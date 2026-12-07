@@ -1,0 +1,1191 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel csempeMod="MENU" id="T1041INT" info="Bejelentő és változásbejelentő lap a Magyarországon fiókteleppel, pénzügyi képviselővel nem rendelkező külföldi vállalkozás, vagy - ha a bejelentést nem a munkáltató teljesíti - a külföldi vállalkozás által foglalkoztatott biztosított részére, a biztosítottra és a biztosítási jogviszonyra vonatkozó adatokról" mainDocumentId="T1041INT" major="1" minor="0" mukodesiMod="KIAJANLAS" name="T1041INT" templateType="single" tipus="VALTOZAS_BEJELENTO" webDefaultLength="4" webInfo="Bejelentő és változásbejelentő lap a Magyarországon fiókteleppel, pénzügyi képviselővel nem rendelkező külföldi vállalkozás, vagy - ha a bejelentést nem a munkáltató teljesíti - a külföldi vállalkozás által foglalkoztatott biztosított részére, a biztosítottra és a biztosítási jogviszonyra vonatkozó adatokról" webName="T1041INT" webOnell="false">
+    <Form id="T1041INT" name="T1041INT" webDefaultLength="4" webInfo="Bejelentő és változásbejelentő lap a Magyarországon fiókteleppel, pénzügyi képviselővel nem rendelkező külföldi vállalkozás, vagy - ha a bejelentést nem a munkáltató teljesíti - a külföldi vállalkozás által foglalkoztatott biztosított részére, a biztosítottra és a biztosítási jogviszonyra vonatkozó adatokról" webName="T1041INT">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="G_120002.html" fgroupType="NORMAL" id="120002" name="Külföldi vállalkozás / Foreign enterprise" wId="FG1">
+            <Fid>120035</Fid>
+            <Fid>0A0001E001A</Fid>
+            <Fid>120036</Fid>
+            <Fid>0A0001E002A</Fid>
+            <Fid>0A0001E003A</Fid>
+            <Fid>0A0001E004A</Fid>
+            <Fid>0A0001E005A</Fid>
+            <Fid>0A0001E006A</Fid>
+            <Fid>0A0001E007A</Fid>
+            <Fid>0A0001E008A</Fid>
+            <Fid>0A0001E009A</Fid>
+            <Fid>0A0001E010A</Fid>
+            <Fid>0A0001E011A</Fid>
+            <Fid>0A0001E012A</Fid>
+            <Fid>0A0001E013A</Fid>
+            <Fid>0A0001E014A</Fid>
+            <Fid>0A0001E015A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="120035" label="Külföldi vállalkozás / Foreign enterprise" mandatory="false" readonly="false" searcher="false" style="text--size-14" type="LABEL" webLength="3" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001E001A" label="Adószáma / Tax Number" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_adószám" webLength="3" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" help="D_3066.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG1_G1_I1_IG3">
+                        <Field id="120036" label="Foglalkoztatott magánszemély / Employed individual" mandatory="false" readonly="false" searcher="false" style="text--size-14" type="LABEL" webLength="3" wId="FG1_G1_I1_IG3_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG1_G1_I1_IG4">
+                        <Field id="0A0001E002A" label="Adóazonosító jele / Tax identification code" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_fogl_adóazon" webLength="3" wId="FG1_G1_I1_IG4_F1" calculated="false" default="false" help="D_1901.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout grid="6" longLabel="true" type="VERTICAL" wId="FG1_V2">
+                <Field id="0A0001E003A" label="A külföldi vállalkozás illetősége szerinti adóazonosító száma / Tax identification number according to the residence of the foreign enterprise" labelGrid="12" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_külf_adóazonosító" webLength="6" wId="FG1_V2_F1" calculated="false" default="false" help="D_3433.html" irids="8" maxLength="40" metaType="1"/>
+            </Layout>
+            <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG1_V3">
+                <Field id="0A0001E004A" label="Külföldi vállalkozás elnevezése / Name of the foreign enterprise" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_név" webLength="12" wId="FG1_V3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+            </Layout>
+            <Layout label="Székhelye / Seat" type="SUBTITLE" wId="FG1_ST4">
+                <Layout type="GROUP" wId="FG1_ST4_G1">
+                    <Layout type="INLINE" wId="FG1_ST4_G1_I1">
+                        <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG1_ST4_G1_I1_IG1">
+                            <Field id="0A0001E005A" label="Ország / Country" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="FŐ_székh_ország" webLength="7" wId="FG1_ST4_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="40" metaType="1" validation="true" valuesListIndex="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="5" type="INLINE_GROUP">
+                            <Field id="120006" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="5" calculated="false" default="false" irids="0" metaType="0"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_ST4_G1_I1_IG3">
+                            <Field id="0A0001E006A" label="Irányítószám / Postal code" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_székh_irsz" webLength="2" wId="FG1_ST4_G1_I1_IG3_F1" calculated="false" default="false" irids="8" mask="#########" maxLength="9" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG1_ST4_G1_I1_IG4">
+                            <Field id="0A0001E007A" label="Város, község / City, village" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_székh_város" webLength="7" wId="FG1_ST4_G1_I1_IG4_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG1_ST4_G1_I1_IG5">
+                            <Field id="0A0001E008A" label="Közterület neve / Name of the  public place" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_székh_közter" webLength="7" wId="FG1_ST4_G1_I1_IG5_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG1_ST4_G1_I1_IG6">
+                            <Field id="0A0001E009A" label="Közterület jellege / Type of the public place" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_székh_közter_jelleg" webLength="3" wId="FG1_ST4_G1_I1_IG6_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_ST4_G1_I1_IG7">
+                            <Field id="0A0001E010A" label="Házszám, hrsz. / House nr.,  parcel nr." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_székh_hsz" webLength="2" wId="FG1_ST4_G1_I1_IG7_F1" calculated="false" default="false" irids="8" maxLength="6" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_ST4_G1_I1_IG8">
+                            <Field id="0A0001E011A" label="Épület / Building" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_székh_ép" webLength="2" wId="FG1_ST4_G1_I1_IG8_F1" calculated="false" default="false" irids="8" maxLength="3" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_ST4_G1_I1_IG9">
+                            <Field id="0A0001E012A" label="Lépcsőház / Staircase" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_székh_lh" webLength="2" wId="FG1_ST4_G1_I1_IG9_F1" calculated="false" default="false" irids="8" maxLength="3" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_ST4_G1_I1_IG10">
+                            <Field id="0A0001E013A" label="Emelet,ajtó / Floor,flat" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_székh_em" webLength="2" wId="FG1_ST4_G1_I1_IG10_F1" calculated="false" default="false" irids="8" maxLength="8" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout grid="4" longLabel="true" type="VERTICAL" wId="FG1_V5">
+                <Field id="0A0001E014A" label="A NAV értesítése alapján javítani kívánt adatlap iktatószáma / Registration Number of the sheet to be corrected based on the notice of the Tax Authority" labelGrid="6" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_iktszám" webLength="4" wId="FG1_V5_F1" calculated="false" default="false" help="D_45.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+            </Layout>
+            <Layout help="S_20.html" label="Adatbejelentés jellege / Type of data report" type="SUBTITLE" wId="FG1_ST6">
+                <Layout grid="2" longLabel="true" type="VERTICAL" wId="FG1_ST6_V1">
+                    <Field id="0A0001E015A" label="(U/V/T - új/változás/törlés) / (U/V/T - new/change/deletion)" labelGrid="12" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="FŐ_jelleg" webLength="2" wId="FG1_ST6_V1_F1" calculated="false" default="false" dynList="false" help="D_3202.html" irids="8" mask="#" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120009" name="A biztosított személy adatai / Personal data of the insured individual " wId="FG2">
+            <Fid>0A0001F001A</Fid>
+            <Fid>0A0001F003A</Fid>
+            <Fid>0A0001F002A</Fid>
+            <Fid>0A0001F004A</Fid>
+            <Fid>0A0001F005A</Fid>
+            <Fid>0A0001F006A</Fid>
+            <Fid>0A0001F007A</Fid>
+            <Fid>0A0001F008A</Fid>
+            <Fid>0A0001F009A</Fid>
+            <Fid>120016</Fid>
+            <Fid>0A0001F010A</Fid>
+            <Fid>0A0001F011A</Fid>
+            <Fid>0A0001F012A</Fid>
+            <Fid>0A0001F013A</Fid>
+            <Fid>0A0001F014A</Fid>
+            <Fid>0A0001F015A</Fid>
+            <Layout grid="3" longLabel="true" type="VERTICAL" wId="FG2_V1">
+                <Field id="0A0001F001A" label="A biztosított magánszemély adóazonosító jele / Tax identification code of the insured individual" labelGrid="10" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_bizt_adóazon" webLength="3" wId="FG2_V1_F1" calculated="false" default="false" help="D_3155.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+            </Layout>
+            <Layout grid="3" longLabel="true" type="VERTICAL" wId="FG2_V2">
+                <Field id="0A0001F003A" label="A biztosított magánszemély tajszáma / Social security number of the insured individual" labelGrid="10" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_tajszám" webLength="3" wId="FG2_V2_F1" calculated="false" default="false" irids="3" mask="###.###.###" maxLength="11" metaType="1"/>
+            </Layout>
+            <Layout grid="2" longLabel="true" type="VERTICAL" wId="FG2_V3">
+                <Field id="0A0001F002A" label="Biztosított magánszemély neme / Sex of the insured individual" labelGrid="10" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="FŐ_neme" webLength="2" wId="FG2_V3_F1" calculated="false" default="false" dynList="false" irids="3" mask="#" maxLength="1" metaType="1" validation="true" valuesListIndex="3"/>
+            </Layout>
+            <Layout type="GROUP" wId="FG2_G4">
+                <Layout type="INLINE" wId="FG2_G4_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG1">
+                        <Field id="0A0001F004A" label="Családi neve / Surname" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_családi_név" webLength="4" wId="FG2_G4_I1_IG1_F1" calculated="false" default="false" irids="7" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG2">
+                        <Field id="0A0001F005A" label="Utóneve / Forename" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_utónév" webLength="4" wId="FG2_G4_I1_IG2_F1" calculated="false" default="false" irids="7" maxLength="20" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG2_G5">
+                <Layout type="INLINE" wId="FG2_G5_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G5_I1_IG1">
+                        <Field id="0A0001F006A" label="Születési családi neve / Surname at birth" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_szül_név" webLength="4" wId="FG2_G5_I1_IG1_F1" calculated="false" default="false" irids="7" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G5_I1_IG2">
+                        <Field id="0A0001F007A" label="Utóneve / Forename" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_szül_utónév" webLength="4" wId="FG2_G5_I1_IG2_F1" calculated="false" default="false" irids="7" maxLength="20" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG2_G6">
+                <Layout type="INLINE" wId="FG2_G6_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G6_I1_IG1">
+                        <Field id="0A0001F008A" label="Anyja szül. cs. neve / Mother’s surname at birth" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_anyja_családi_név" webLength="4" wId="FG2_G6_I1_IG1_F1" calculated="false" default="false" irids="7" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G6_I1_IG2">
+                        <Field id="0A0001F009A" label="Utóneve / Forename" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_anyja_utónév" webLength="4" wId="FG2_G6_I1_IG2_F1" calculated="false" default="false" irids="7" maxLength="20" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG2_G7">
+                <Layout type="INLINE" wId="FG2_G7_I1">
+                    <Layout fixGrid="false" grid="12" type="INLINE_GROUP" wId="FG2_G7_I1_IG1">
+                        <Field id="120016" label="Születési helye / Place of birth" mandatory="false" readonly="false" searcher="false" style="text--size-14" type="LABEL" webLength="12" wId="FG2_G7_I1_IG1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G7_I1_IG2">
+                        <Field id="0A0001F010A" label="Város, község / City, village" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_szül_város" webLength="4" wId="FG2_G7_I1_IG2_F1" calculated="false" default="false" irids="7" maxLength="40" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G7_I1_IG3">
+                        <Field id="0A0001F011A" label="Ország / Country" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_szül_ország" webLength="4" wId="FG2_G7_I1_IG3_F1" calculated="false" default="false" irids="7" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout grid="3" longLabel="false" type="VERTICAL" wId="FG2_V8">
+                <Field id="0A0001F012A" label="Születési idő / Date of birth" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="FŐ_szül_idő" webLength="3" wId="FG2_V8_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+            </Layout>
+            <Layout type="GROUP" wId="FG2_G9">
+                <Layout type="INLINE" wId="FG2_G9_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_G9_I1_IG1">
+                        <Field id="0A0001F013A" label="Állampolgársága / Citizenship" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="FŐ_állampolgárságkód" webLength="3" wId="FG2_G9_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="8" mask="##" matrixDelimiter="=" matrixFieldColNum="1" matrixFieldList="1,2" matrixId="egyseges_orszagkodok_hontalan" maxLength="2" metaType="1" validation="true"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="9" type="INLINE_GROUP" wId="FG2_G9_I1_IG2">
+                        <Field id="0A0001F014A" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_állampolgárság" webLength="9" wId="FG2_G9_I1_IG2_F1" calculated="true" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG2_H10">
+                <Field id="0A0001F015A" label="A három vagy több gyermeket nevelő munkaerőpiacra lépő nők után érvényesíthető adókedvezménnyel kapcsolatos családi pótlékra való jogosultságra szóló igazolás iránti kérelem (jelölje, ha a fenti biztosított igényli és ezúton kérelmezi)." labelGrid="11" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="FŐ_sok_gyerekes_kérelem" webLength="1" wId="FG2_H10_F1" calculated="false" default="false" help="D_3458.html" irids="9" metaType="4"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="G_120027.html" fgroupType="NORMAL" id="120027" name="A jogviszony adatai / Data of legal relationship " wId="FG3">
+            <Fid>120028</Fid>
+            <Fid>0A0001G0001AA</Fid>
+            <Fid>0A0001G0001BA</Fid>
+            <Fid>120029</Fid>
+            <Fid>0A0001G0002AA</Fid>
+            <Fid>0A0001G0002BA</Fid>
+            <Fid>120033</Fid>
+            <Fid>0A0001G0003AA</Fid>
+            <Fid>0A0001G0003BA</Fid>
+            <Fid>120034</Fid>
+            <Fid>0A0001G0004AA</Fid>
+            <Fid>0A0001G0004BA</Fid>
+            <Layout type="GROUP" wId="FG3_G1">
+                <Layout type="INLINE" wId="FG3_G1_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G1_I1_IG1">
+                        <Field id="120028" label="Biztosítási jogviszony kezdete / Start of insurance relationship" mandatory="false" readonly="false" searcher="false" style="text--size-14" type="LABEL" webLength="4" wId="FG3_G1_I1_IG1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G1_I1_IG2">
+                        <Field id="0A0001G0001AA" label="Korábbi adatok (változás/törlés esetén) /  previous data (change/deletion)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="FŐ_korábbi_jv_kezdet" webLength="4" wId="FG3_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G1_I1_IG3">
+                        <Field id="0A0001G0001BA" label="Új adatok (új/változás esetén) / new data (new/change)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="FŐ_új_jv_kezdet" webLength="4" wId="FG3_G1_I1_IG3_F1" calculated="false" default="false" help="D_116.html" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G1_I1_IG4">
+                        <Field id="120029" label="Biztosítási jogviszony vége / End of insurance relationship" mandatory="false" readonly="false" searcher="false" style="text--size-14" type="LABEL" webLength="4" wId="FG3_G1_I1_IG4_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G1_I1_IG5">
+                        <Field id="0A0001G0002AA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="FŐ_korábbi_jv_vég" webLength="4" wId="FG3_G1_I1_IG5_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G1_I1_IG6">
+                        <Field id="0A0001G0002BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="FŐ_új_jv_vég" webLength="4" wId="FG3_G1_I1_IG6_F1" calculated="false" default="false" help="D_118.html" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G1_I1_IG7">
+                        <Field id="120033" label="Biztosítás szünetelésének kezdete / Start of suspension" mandatory="false" readonly="false" searcher="false" style="text--size-14" type="LABEL" webLength="4" wId="FG3_G1_I1_IG7_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G1_I1_IG8">
+                        <Field id="0A0001G0003AA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="FŐ_korábbi_szünet_kezdet" webLength="4" wId="FG3_G1_I1_IG8_F1" calculated="false" default="false" help="D_123.html" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G1_I1_IG9">
+                        <Field id="0A0001G0003BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="FŐ_új_szünet_kezdet" webLength="4" wId="FG3_G1_I1_IG9_F1" calculated="false" default="false" help="D_124.html" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G1_I1_IG10">
+                        <Field id="120034" label="Biztosítás szünetelésének vége / End of suspension of insurance" mandatory="false" readonly="false" searcher="false" style="text--size-14" type="LABEL" webLength="4" wId="FG3_G1_I1_IG10_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G1_I1_IG11">
+                        <Field id="0A0001G0004AA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="FŐ_korábbi_szünet_vég" webLength="4" wId="FG3_G1_I1_IG11_F1" calculated="false" default="false" help="D_125.html" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G1_I1_IG12">
+                        <Field id="0A0001G0004BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="FŐ_új_szünet_vég" webLength="4" wId="FG3_G1_I1_IG12_F1" calculated="false" default="false" help="D_126.html" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="3" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120022" name="Aláírás / Signature" wId="FG4">
+            <Fid>0A0001H001A</Fid>
+            <Fid>0A0001H002A</Fid>
+            <Fid>0A0001H003A</Fid>
+            <Fid>0A0001H004A</Fid>
+            <Fid>0A0001H005A</Fid>
+            <Layout type="GROUP" wId="FG4_G1">
+                <Layout type="INLINE" wId="FG4_G1_I1">
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG4_G1_I1_IG1">
+                        <Field id="0A0001H001A" label="Adózó vagy képviselője (meghatalmazottja, szervezeti képviselője) neve nyomtatott betűvel / Name of taxpayer or his representative  (proxy, organization representative) in capital letters" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_aláírás_név" webLength="6" wId="FG4_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G1_I1_IG2">
+                        <Field id="0A0001H002A" label="Helység / Place" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_aláírás_helység" webLength="4" wId="FG4_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G1_I1_IG3">
+                        <Field id="0A0001H003A" label="Dátum / Date" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="FŐ_aláírás_dátum" webLength="2" wId="FG4_G1_I1_IG3_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG4_H2">
+                <Field id="0A0001H004A" label="Jelölje x-szel, ha meghatalmazását csatolta! / Mark with an X, if you are a proxy and have attached your authorisation!" labelGrid="11" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="FŐ_meghat_csat" webLength="1" wId="FG4_H2_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG4_H3">
+                <Field id="0A0001H005A" label="Jelölje x-szel, ha az adóhatósághoz bejelentett, a nyomtatvány aláírására jogosult állandó meghatalmazott! / Mark with an X if you are a permanent proxy registered at the tax authority with the right to sign the form!" labelGrid="11" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="FŐ_állandó_meghat" webLength="1" wId="FG4_H3_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+        </FieldGroup>
+        <GuiLabel grid="3" id="120036" style="text--size-14" label="Foglalkoztatott magánszemély / Employed individual"/>
+        <GuiLabel grid="12" id="120016" style="text--size-14" label="Születési helye / Place of birth"/>
+        <GuiLabel grid="4" id="120028" style="text--size-14" label="Biztosítási jogviszony kezdete / Start of insurance relationship"/>
+        <GuiLabel grid="4" id="120033" style="text--size-14" label="Biztosítás szünetelésének kezdete / Start of suspension"/>
+        <GuiLabel grid="4" id="120034" style="text--size-14" label="Biztosítás szünetelésének vége / End of suspension of insurance"/>
+        <GuiLabel grid="3" id="120035" style="text--size-14" label="Külföldi vállalkozás / Foreign enterprise"/>
+        <GuiLabel grid="4" id="120029" style="text--size-14" label="Biztosítási jogviszony vége / End of insurance relationship"/>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Matrix name="egyseges_orszagkodok_hontalan">
+            <Value>AD=Andorra</Value>
+            <Value>AE=Egyesült Arab Emírségek</Value>
+            <Value>AF=Afganisztán</Value>
+            <Value>AG=Antigua</Value>
+            <Value>AI=Anguilla</Value>
+            <Value>AL=Albánia</Value>
+            <Value>AM=Örményország</Value>
+            <Value>AO=Angola</Value>
+            <Value>AQ=Antarktisz</Value>
+            <Value>AR=Argentína</Value>
+            <Value>AS=Amerikai Szamoa</Value>
+            <Value>AT=Ausztria</Value>
+            <Value>AU=Ausztrália</Value>
+            <Value>AW=Aruba</Value>
+            <Value>AX=Aaland szigetek</Value>
+            <Value>AZ=Azerbajdzsán</Value>
+            <Value>BA=Bosznia-Hercegovina</Value>
+            <Value>BB=Barbados</Value>
+            <Value>BD=Banglades</Value>
+            <Value>BE=Belgium</Value>
+            <Value>BF=Burkina Faso</Value>
+            <Value>BG=Bulgária</Value>
+            <Value>BH=Bahrain</Value>
+            <Value>BI=Burundi</Value>
+            <Value>BJ=Benin</Value>
+            <Value>BL=Saint Barthélémy</Value>
+            <Value>BM=Bermuda</Value>
+            <Value>BN=Brunei</Value>
+            <Value>BO=Bolívia</Value>
+            <Value>BQ=Bonaire</Value>
+            <Value>BR=Brazília</Value>
+            <Value>BS=Bahama-szigetek Nassau</Value>
+            <Value>BT=Bhután</Value>
+            <Value>BV=Bouvet-sziget</Value>
+            <Value>BW=Botswana</Value>
+            <Value>BY=Fehéroroszország</Value>
+            <Value>BZ=Belize</Value>
+            <Value>CA=Kanada</Value>
+            <Value>CC=Kókusz (Keeling)-szigetek</Value>
+            <Value>CD=Kongói Demokratikus Köztársaság</Value>
+            <Value>CF=Közép-Afrikai Köztársaság</Value>
+            <Value>CG=Kongó</Value>
+            <Value>CH=Svájc</Value>
+            <Value>CI=Elefántcsontpart</Value>
+            <Value>CK=Cook-szigetek</Value>
+            <Value>CL=Chile</Value>
+            <Value>CM=Kamerun</Value>
+            <Value>CN=Kína</Value>
+            <Value>CO=Kolumbia</Value>
+            <Value>CR=Costa Rica</Value>
+            <Value>CU=Kuba</Value>
+            <Value>CV=Zöldfoki Köztársaság</Value>
+            <Value>CW=Curacao</Value>
+            <Value>CX=Karácsony-sziget</Value>
+            <Value>CY=Ciprus</Value>
+            <Value>CZ=Csehország</Value>
+            <Value>DE=Németország</Value>
+            <Value>DJ=Dzsibuti</Value>
+            <Value>DK=Dánia</Value>
+            <Value>DM=Dominika</Value>
+            <Value>DO=Dominikai Köztársaság</Value>
+            <Value>DZ=Algéria</Value>
+            <Value>EC=Equador</Value>
+            <Value>EE=Észtország</Value>
+            <Value>EG=Egyiptom</Value>
+            <Value>EH=Nyugat-Szahara</Value>
+            <Value>ER=Eritrea</Value>
+            <Value>ES=Spanyolország</Value>
+            <Value>ET=Etiópia</Value>
+            <Value>FI=Finnország</Value>
+            <Value>FJ=Fidzsi-szigetek</Value>
+            <Value>FK=Falkland-szigetek</Value>
+            <Value>FM=Mikronézia</Value>
+            <Value>FO=Faroe szigetek</Value>
+            <Value>FR=Franciaország</Value>
+            <Value>FX=France, metropolitan</Value>
+            <Value>GA=Gabon</Value>
+            <Value>GB=Egyesült Királyság (Nagy Britannia)</Value>
+            <Value>GD=Grenada</Value>
+            <Value>GE=Grúzia</Value>
+            <Value>GF=Francia Guiana</Value>
+            <Value>GG=Guernsey</Value>
+            <Value>GH=Ghana</Value>
+            <Value>GI=Gibraltár</Value>
+            <Value>GL=Grönland</Value>
+            <Value>GM=Gambia</Value>
+            <Value>GN=Guinea</Value>
+            <Value>GP=Guadeloupe</Value>
+            <Value>GQ=Egyenlítői Guinea</Value>
+            <Value>GR=Görögország</Value>
+            <Value>GS=Déli-Georgia és Déli-Sandwich-szigetek</Value>
+            <Value>GT=Guatemala</Value>
+            <Value>GU=Guam</Value>
+            <Value>GW=Bissau-Guinea</Value>
+            <Value>GY=Guyana</Value>
+            <Value>HK=Hongkong</Value>
+            <Value>HM=Heard-sziget és McDonalds-szigetek</Value>
+            <Value>HN=Honduras</Value>
+            <Value>HR=Horvátország</Value>
+            <Value>HT=Haiti</Value>
+            <Value>HU=Magyarország</Value>
+            <Value>ID=Indonézia</Value>
+            <Value>IE=Írország</Value>
+            <Value>IL=Izrael</Value>
+            <Value>IM=Man sziget</Value>
+            <Value>IN=India</Value>
+            <Value>IO=Brit Indiai-Óceániai Terület</Value>
+            <Value>IQ=Irak</Value>
+            <Value>IR=Irán</Value>
+            <Value>IS=Izland</Value>
+            <Value>IT=Olaszország</Value>
+            <Value>JE=Jersey</Value>
+            <Value>JM=Jamaica</Value>
+            <Value>JO=Jordánia</Value>
+            <Value>JP=Japán</Value>
+            <Value>KE=Kenya</Value>
+            <Value>KG=Kirgizisztán</Value>
+            <Value>KH=Kambodzsa</Value>
+            <Value>KI=Kiribati Köztársaság Tuvalu</Value>
+            <Value>KM=Comore-szigetek</Value>
+            <Value>KN=Saint Christopher és Nevis</Value>
+            <Value>KP=Koreai NDK</Value>
+            <Value>KR=Dél Korea</Value>
+            <Value>KW=Kuwait</Value>
+            <Value>KY=Kajmán-szigetek</Value>
+            <Value>KZ=Kazahsztán</Value>
+            <Value>LA=Laosz</Value>
+            <Value>LB=Libanon</Value>
+            <Value>LC=Saint Lucia</Value>
+            <Value>LI=Liechtenstein</Value>
+            <Value>LK=Sri Lanka</Value>
+            <Value>LR=Liberia</Value>
+            <Value>LS=Lesotho</Value>
+            <Value>LT=Litvánia</Value>
+            <Value>LU=Luxemburg</Value>
+            <Value>LV=Lettország</Value>
+            <Value>LY=Líbia</Value>
+            <Value>MA=Marokkó</Value>
+            <Value>MC=Monaco</Value>
+            <Value>MD=Moldova</Value>
+            <Value>ME=Montenegro</Value>
+            <Value>MF=Saint Martin</Value>
+            <Value>MG=Malgas Köztársaság</Value>
+            <Value>MH=Marshall-szigetek</Value>
+            <Value>MK=Észak-Macedónia</Value>
+            <Value>ML=Mali</Value>
+            <Value>MM=Mianmar</Value>
+            <Value>MN=Mongólia</Value>
+            <Value>MO=Macao</Value>
+            <Value>MP=Északi-Mariana-szigetek</Value>
+            <Value>MQ=Martinique</Value>
+            <Value>MR=Mauritania</Value>
+            <Value>MS=Montserrat</Value>
+            <Value>MT=Málta</Value>
+            <Value>MU=Mauritius</Value>
+            <Value>MV=Maldív-szigetek</Value>
+            <Value>MW=Malawi</Value>
+            <Value>MX=Mexikó</Value>
+            <Value>MY=Malajzia</Value>
+            <Value>MZ=Mozambik</Value>
+            <Value>NA=Namíbia</Value>
+            <Value>NC=Új-Kaledónia</Value>
+            <Value>NE=Niger</Value>
+            <Value>NF=Norfolk szigetek</Value>
+            <Value>NG=Nigéria</Value>
+            <Value>NI=Nicaragua</Value>
+            <Value>NL=Hollandia</Value>
+            <Value>NO=Norvégia</Value>
+            <Value>NP=Nepál</Value>
+            <Value>NR=Nauru</Value>
+            <Value>NU=Niue</Value>
+            <Value>NZ=Új-Zéland</Value>
+            <Value>OM=Omán</Value>
+            <Value>PA=Panama</Value>
+            <Value>PE=Peru</Value>
+            <Value>PF=Francia Polinézia</Value>
+            <Value>PG=Pápua Új-Ginea</Value>
+            <Value>PH=Fülöp-szigetek</Value>
+            <Value>PK=Pakisztán</Value>
+            <Value>PL=Lengyelország</Value>
+            <Value>PM=Saint Pierre és Miquelon</Value>
+            <Value>PN=Pitcairn-sziget</Value>
+            <Value>PR=Puerto Rico</Value>
+            <Value>PS=Palesztína</Value>
+            <Value>PT=Portugália</Value>
+            <Value>PW=Palau</Value>
+            <Value>PY=Paraguay</Value>
+            <Value>QA=Quatar</Value>
+            <Value>RE=Reunion</Value>
+            <Value>RO=Románia</Value>
+            <Value>RS=Szerbia</Value>
+            <Value>RU=Oroszország</Value>
+            <Value>RW=Ruanda</Value>
+            <Value>SA=Szaud-Arábia</Value>
+            <Value>SB=Solomon-szigetek</Value>
+            <Value>SC=Seychelle-szigetek</Value>
+            <Value>SD=Szudán</Value>
+            <Value>SE=Svédország</Value>
+            <Value>SG=Szingapúr</Value>
+            <Value>SH=Szent Ilona</Value>
+            <Value>SI=Szlovénia</Value>
+            <Value>SJ=Svalbard és Jan Mayen</Value>
+            <Value>SK=Szlovákia</Value>
+            <Value>SL=Sierra Leone</Value>
+            <Value>SM=San Marino</Value>
+            <Value>SN=Szenegál</Value>
+            <Value>SO=Szomália</Value>
+            <Value>SR=Suriname</Value>
+            <Value>SS=Dél-Szudán</Value>
+            <Value>ST=Sao Tome és Principe</Value>
+            <Value>SV=Salvador</Value>
+            <Value>SX=St. Maarten</Value>
+            <Value>SY=Szíria</Value>
+            <Value>SZ=Szváziföld</Value>
+            <Value>TC=Turks- és Caicos-szigetek</Value>
+            <Value>TD=Csád</Value>
+            <Value>TF=Francia Déli Területek</Value>
+            <Value>TG=Togo</Value>
+            <Value>TH=Thaiföld</Value>
+            <Value>TJ=Tadzsikisztán</Value>
+            <Value>TK=Tokelau-szigetek</Value>
+            <Value>TL=Kelet-Timor</Value>
+            <Value>TM=Türkmenisztán</Value>
+            <Value>TN=Tunézia</Value>
+            <Value>TO=Tonga</Value>
+            <Value>TR=Törökország</Value>
+            <Value>TT=Trinidad és Tobago</Value>
+            <Value>TV=Tuvalu</Value>
+            <Value>TW=Taiwan</Value>
+            <Value>TZ=Tanzánia</Value>
+            <Value>UA=Ukrajna</Value>
+            <Value>UG=Uganda</Value>
+            <Value>UM=Amerikai Csendes-óceáni-Szigetek</Value>
+            <Value>US=Amerikai Egyesült Államok</Value>
+            <Value>UY=Uruguay</Value>
+            <Value>UZ=Üzbegisztán</Value>
+            <Value>VA=Vatikán</Value>
+            <Value>VC=Saint Vincent és Grenadines</Value>
+            <Value>VE=Venezuela</Value>
+            <Value>VG=Brit Virgin-szigetek</Value>
+            <Value>VI=Amerikai Virgin-szigetek</Value>
+            <Value>VN=Vietnámi Köztársaság</Value>
+            <Value>VU=Vanuatu</Value>
+            <Value>W1=Gáza és Jerikó</Value>
+            <Value>WF=Wallis és Futuna</Value>
+            <Value>WS=Nyugat-Szamoa</Value>
+            <Value>XK=Koszovó</Value>
+            <Value>YE=Jemeni Arab Köztársaság</Value>
+            <Value>YT=Mayotte</Value>
+            <Value>ZA=Dél-Afrikai Köztársaság</Value>
+            <Value>ZM=Zambia</Value>
+            <Value>ZW=Zimbabwe</Value>
+            <Value>00=Hontalan</Value>
+        </Matrix>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem help="M_120001.html" id="120001" leaf="true" name="KÜLFÖLDI VÁLLALKOZÁS ADATAI / DATA OF THE FOREIGN ENTERPRISE " parentId="ROOT_MENUITEM" pos="1" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120008.html" id="120008" leaf="true" name="A BIZTOSÍTOTT SZEMÉLY ADATAI / PERSONAL DATA OF THE INSURED INDIVIDUAL" parentId="ROOT_MENUITEM" pos="2" wizard="false">
+                    <FieldGroupId>120009</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120026.html" id="120026" leaf="true" name="A JOGVISZONY ADATAI / DATA OF LEGAL RELATIONSHIP" parentId="ROOT_MENUITEM" pos="3" wizard="false">
+                    <FieldGroupId>120027</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120021.html" id="120021" leaf="true" name="ALÁÍRÁS / SIGNATURE" parentId="ROOT_MENUITEM" pos="4" wizard="false">
+                    <FieldGroupId>120022</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+                <TileMenuItem id="120008"/>
+                <TileMenuItem id="120026"/>
+                <TileMenuItem id="120021"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="warning">
+            <CalcId>53</CalcId>
+            <Msg>. (Hibakód=&lt;M023&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="error">
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="3" msgLevel="error">
+            <CalcId>73</CalcId>
+            <CalcId>74</CalcId>
+            <CalcId>75</CalcId>
+            <CalcId>76</CalcId>
+            <CalcId>77</CalcId>
+            <CalcId>78</CalcId>
+            <CalcId>79</CalcId>
+            <CalcId>80</CalcId>
+            <CalcId>81</CalcId>
+            <CalcId>82</CalcId>
+            <Msg>. (Hibakód=&lt;M025&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="error">
+            <CalcId>7</CalcId>
+            <Msg>A megadott adószám hibás. Kérjük, szíveskedjen javítani! / The indicated tax number is incorrect. Correct it please. (Hibakód=&lt;P003&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="error">
+            <CalcId>54</CalcId>
+            <Msg>Nem lehet egyszerre kitöltött a külföldi vállalkozás adószáma, és a foglalkoztatott magánszemély adóazonosító jele. Kérjük, olvassa el a kitöltési útmutatót! / The tax number of the foreign enterprise and the tax identification code of the employed individual may not be completed at the same time.  Please read the guide how to fill in the form. (Hibakód=&lt;M002&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="error">
+            <CalcId>4</CalcId>
+            <Msg>A megadott adóazonosító jel hibás. Kérjük, szíveskedjen javítani. / The indicated tax identification code is incorrect. Correct it please. (Hibakód=&lt;P004&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>5</CalcId>
+            <Msg>Nem lehet egyszerre kitöltetlen a külföldi vállalkozás adószáma, és a foglalkoztatott magánszemély adóazonosító jele. Kérjük, olvassa el a kitöltési útmutatót! / The tax number of the foreign enterprise and the tax identification code of the employed individual may not be left blank  at the same time. Please read the guide how to fill in the form! (Hibakód=&lt;M015&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="error">
+            <CalcId>100</CalcId>
+            <Msg>Ha a bejelentést a foglalkoztatott teljesíti, a külföldi vállalkozásnak az illetősége szerinti állam hatósága által magállapított adóazonosító számát kell megadni./If the notification is submitted by the employee, the tax identification number assigned to the foreign company by the authorities of the country of residence must be provided. (Hibakód=&lt;M031&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="error">
+            <CalcId>10</CalcId>
+            <Msg>A külföldi vállalkozás nevét kötelező megadni! / It is obligatory to complete the name of the foreign enterprise. (Hibakód=&lt;M003&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>55</CalcId>
+            <Msg>Kérjük adja meg az adatbejelentés jellegét: új adat bejelentése (U), korábban bejelentett adatok törlése (T), változás bejelentése (V). / Please fill in the type of data  supplied in Section 1:   new data supplied (U), cancellation of previously reported data (T) change report (V). (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>13</CalcId>
+            <CalcId>84</CalcId>
+            <CalcId>85</CalcId>
+            <CalcId>86</CalcId>
+            <CalcId>89</CalcId>
+            <CalcId>90</CalcId>
+            <CalcId>91</CalcId>
+            <CalcId>92</CalcId>
+            <CalcId>93</CalcId>
+            <CalcId>94</CalcId>
+            <Msg>A mező kötelezően kitöltendő! /This field is mandatory. (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>15</CalcId>
+            <Msg>Ha a foglalkoztatott magánszemély adóazonosító jel sora kitöltött, a biztosított magánszemély adóazonosító jelével meg kell egyeznie. / If  the tax identification code of the employed individual is completed, it must be identical with the tax identification code of the insured individual. (Hibakód=&lt;M006&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>14</CalcId>
+            <Msg>A megadott adóazonosító jel hibás. Kérjük, szíveskedjen javítani. / The indicated tax identification code is incorrect. Correct it please. (Hibakód=&lt;P005&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="error">
+            <CalcId>2</CalcId>
+            <Msg>A TAJ szám megadása kötelező. / Filling Out of Social Security number (i.e TAJ) is obligatory. (Hibakód=&lt;M007&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="error">
+            <CalcId>3</CalcId>
+            <Msg>A megadott TAJ szám hibás. Kérjük, szíveskedjen javítani. / The indicated Social Security number (i.e.TAJ) is incorrect. Correct it please. (Hibakód=&lt;M008&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="error">
+            <CalcId>56</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>59</CalcId>
+            <CalcId>61</CalcId>
+            <CalcId>60</CalcId>
+            <CalcId>62</CalcId>
+            <Msg>Új bejelentés esetén nem tölthetőek ki! / In the case of a new registration may not be completed (Hibakód=&lt;M009&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>17</CalcId>
+            <Msg>Kérjük, hogy adja meg a biztosítási jogviszony kezdetét./ Please indicate the start of insurance relationship. (Hibakód=&lt;M022&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="error">
+            <CalcId>63</CalcId>
+            <CalcId>64</CalcId>
+            <CalcId>65</CalcId>
+            <CalcId>66</CalcId>
+            <Msg>Törlés esetén az új adatok  megadása nem lehetséges! / In the case of deletion no new data can be given. (Hibakód=&lt;M010&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="error">
+            <CalcId>37</CalcId>
+            <Msg>Kérjük, hogy adja meg a biztosítási jogviszony kezdetét. / Please indicate the start of insurance relationship. (Hibakód=&lt;M011&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="error">
+            <CalcId>67</CalcId>
+            <Msg>A biztosítási jogviszony vége nem lehet korábbi, mint a biztosítási jogviszony kezdete! / The end of the insurance relationship can not be earlier than the start of the insurance relationship. (Hibakód=&lt;M018&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="error">
+            <CalcId>20</CalcId>
+            <Msg>Adja meg a szünetelés kezdő időpontját! / Indicate the starting date of the suspension (Hibakód=&lt;M013&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="error">
+            <CalcId>102</CalcId>
+            <CalcId>103</CalcId>
+            <Msg>Jogviszony szüneteltetés bejelentésekor először a szüneteltetés kezdetét adja meg. A szüneteltetés zárása csak úgy adható meg, ha korábban bejelentette már a szüneteltés kezdetét. /When reporting the suspension of a legal relationship, first specify the start date of the suspension. The end date of the suspension can only be specified if you have already reported the start date of the suspension. (Hibakód=&lt;M032&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="error">
+            <CalcId>95</CalcId>
+            <Msg>A jogviszony szüneteltetésének kezdő dátuma nem lehet korábbi, mint a jogviszony kezdete. / The start date of the suspension of the legal relationship cannot be earlier than the start date of the legal relationship. (Hibakód=&lt;M026&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="error">
+            <CalcId>96</CalcId>
+            <Msg>A jogviszony szüneteltetésének kezdő dátuma nem lehet későbbi, mint a jogviszony zárás dátuma. /The start date of the suspension of the legal relationship may not be later than the date of termination of the legal relationship. (Hibakód=&lt;M027&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="error">
+            <CalcId>98</CalcId>
+            <CalcId>99</CalcId>
+            <Msg>A jogviszony szüneteltetésének záró dátuma nem lehet későbbi, mint a jogviszony vége. /The closing date of the suspension of the legal relationship may not be later than the end of the legal relationship. (Hibakód=&lt;M029&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="error">
+            <CalcId>51</CalcId>
+            <Msg>. (Hibakód=&lt;M024&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120009</SearchFieldGroupId>
+        <SearchFieldGroupId>120027</SearchFieldGroupId>
+        <SearchFieldGroupId>120022</SearchFieldGroupId>
+        <ValuesList id="-278419104" index="1">
+            <List>Afganisztán</List>
+            <List>Albánia</List>
+            <List>Algéria</List>
+            <List>Amerikai Egyesült Államok</List>
+            <List>Amerikai Samoa</List>
+            <List>Andorra</List>
+            <List>Angola</List>
+            <List>Anguilla</List>
+            <List>Antarktisz</List>
+            <List>Antigua és Barbuda</List>
+            <List>Argentína</List>
+            <List>Aruba</List>
+            <List>Ausztrália</List>
+            <List>Ausztria</List>
+            <List>Azerbajdzsán</List>
+            <List>Bahamák</List>
+            <List>Bahrein</List>
+            <List>Banglades</List>
+            <List>Barbados</List>
+            <List>Belgium</List>
+            <List>Belize</List>
+            <List>Belarusz</List>
+            <List>Benin</List>
+            <List>Bermuda</List>
+            <List>Bhután</List>
+            <List>Bolívia</List>
+            <List>Bosznia-Hercegovina</List>
+            <List>Botswana</List>
+            <List>Bouvet-sziget</List>
+            <List>Brazília</List>
+            <List>Brit Indiai-óceáni Terület</List>
+            <List>Brunei</List>
+            <List>Bulgária</List>
+            <List>Burkina Faso</List>
+            <List>Burundi</List>
+            <List>Chile</List>
+            <List>Ciprus</List>
+            <List>Cocos-szigetek</List>
+            <List>Comoros</List>
+            <List>Cook-szigetek</List>
+            <List>Costa Rica</List>
+            <List>Csád</List>
+            <List>Cseh Köztársaság</List>
+            <List>Dánia</List>
+            <List>Dél-afrikai Köztársaság</List>
+            <List>Dél-Georgia és Dél-Sandwich-szigetek</List>
+            <List>Dominika</List>
+            <List>Dominikai Köztársaság</List>
+            <List>Dzsibuti</List>
+            <List>Ecuador</List>
+            <List>Egyenlítői Guinea</List>
+            <List>Egyesült államok külső szigetei</List>
+            <List>Egyesült Arab Emírségek</List>
+            <List>Egyesült Királyság</List>
+            <List>Egyiptom</List>
+            <List>Elefántcsontpart</List>
+            <List>Eritrea</List>
+            <List>Északi-Mariana-szigetek</List>
+            <List>Észtország</List>
+            <List>Etiópia</List>
+            <List>Falkland-szigetek</List>
+            <List>Faroe-szigetek</List>
+            <List>Fidzsi-szigetek</List>
+            <List>Finnország</List>
+            <List>Francia déli területek</List>
+            <List>Francia Guyana</List>
+            <List>Francia Polinézia</List>
+            <List>Franciaország</List>
+            <List>Fülöp-szigetek</List>
+            <List>Gabon</List>
+            <List>Gambia</List>
+            <List>Ghána</List>
+            <List>Gibraltár</List>
+            <List>Görögország</List>
+            <List>Grenada</List>
+            <List>Grönland</List>
+            <List>Grúzia</List>
+            <List>Guadeloupe</List>
+            <List>Guam-szigetek</List>
+            <List>Guatemala</List>
+            <List>Guinea</List>
+            <List>Guinea-Bissau</List>
+            <List>Guyana</List>
+            <List>Haiti</List>
+            <List>Heard- és McDonald-szigetek</List>
+            <List>Holland Antillák</List>
+            <List>Hollandia</List>
+            <List>Honduras</List>
+            <List>Hongkong</List>
+            <List>Horvátország</List>
+            <List>India</List>
+            <List>Indonézia</List>
+            <List>Irak</List>
+            <List>Irán</List>
+            <List>Írország</List>
+            <List>Ismeretlen</List>
+            <List>Izland</List>
+            <List>Izrael</List>
+            <List>Jamaica</List>
+            <List>Japán</List>
+            <List>Jemen</List>
+            <List>Jersey</List>
+            <List>Jordánia</List>
+            <List>Kajmán-szigetek</List>
+            <List>Kambodzsa</List>
+            <List>Kamerun</List>
+            <List>Kanada</List>
+            <List>Karácsony-szigetek</List>
+            <List>Katar</List>
+            <List>Kazahsztán</List>
+            <List>Kenya</List>
+            <List>Kína</List>
+            <List>Kirgizisztán</List>
+            <List>Kiribati</List>
+            <List>Kolumbia</List>
+            <List>Kongó</List>
+            <List>Kongói Demokratikus Köztársaság</List>
+            <List>Koreai Köztársaság</List>
+            <List>Koreai NDK</List>
+            <List>Közép-Afrikai Köztársaság</List>
+            <List>Kuba</List>
+            <List>Kuwait</List>
+            <List>Laosz</List>
+            <List>Lengyelország</List>
+            <List>Lesotho</List>
+            <List>Lettország</List>
+            <List>Libanon</List>
+            <List>Libéria</List>
+            <List>Líbia</List>
+            <List>Liechtenstein</List>
+            <List>Litvánia</List>
+            <List>Luxemburg</List>
+            <List>Macedónia</List>
+            <List>Madagaszkár</List>
+            <List>Makaó</List>
+            <List>Malajzia</List>
+            <List>Malawi</List>
+            <List>Maldív-szigetek</List>
+            <List>Mali</List>
+            <List>Málta</List>
+            <List>Marokkó</List>
+            <List>Marshall-szigetek</List>
+            <List>Martinique</List>
+            <List>Mauritánia</List>
+            <List>Mauritius</List>
+            <List>Mayotte</List>
+            <List>Mexikó</List>
+            <List>Mikronézia</List>
+            <List>Moldova</List>
+            <List>Monaco</List>
+            <List>Mongólia</List>
+            <List>Montserrat</List>
+            <List>Mozambik</List>
+            <List>Myanmar (Burma)</List>
+            <List>Namíbia</List>
+            <List>Nauru</List>
+            <List>Németország</List>
+            <List>Nepál</List>
+            <List>Nicaragua</List>
+            <List>Niger</List>
+            <List>Nigéria</List>
+            <List>Niue</List>
+            <List>Norfolk szigetek</List>
+            <List>Norvégia</List>
+            <List>Nyugat-Szahara</List>
+            <List>Nyugat-Szamoa</List>
+            <List>Olaszország</List>
+            <List>Omán</List>
+            <List>Oroszország</List>
+            <List>Örményország</List>
+            <List>Pakisztán</List>
+            <List>Palau</List>
+            <List>Palesztína</List>
+            <List>Panama</List>
+            <List>Papua Új-Guinea</List>
+            <List>Paraguay</List>
+            <List>Peru</List>
+            <List>Pitcairn-szigetek</List>
+            <List>Portugália</List>
+            <List>Puerto Rico</List>
+            <List>Reunion</List>
+            <List>Románia</List>
+            <List>Ruanda</List>
+            <List>Salamon-szigetek</List>
+            <List>Salvador</List>
+            <List>San Marino</List>
+            <List>Sao Tome és Principe</List>
+            <List>Seychelle-szigetek</List>
+            <List>Sierra Leone</List>
+            <List>Spanyolország</List>
+            <List>Srí Lanka</List>
+            <List>Suriname</List>
+            <List>Svájc</List>
+            <List>Svalbard- és Jan Mayen-szigetek</List>
+            <List>Svédország</List>
+            <List>Szaúd-Arábia</List>
+            <List>Szenegál</List>
+            <List>Szent Ilona</List>
+            <List>Szent Kitts és Nevis</List>
+            <List>Szent Lucia</List>
+            <List>Szent Pierre és Miquelon</List>
+            <List>Szent Vincent és Grenadine-szigetek</List>
+            <List>Szerbia-Montenegró</List>
+            <List>Szingapúr</List>
+            <List>Szíria</List>
+            <List>Szlovákia</List>
+            <List>Szlovénia</List>
+            <List>Szomália</List>
+            <List>Szudán</List>
+            <List>Szváziföld</List>
+            <List>Tadzsikisztán</List>
+            <List>Tajvan</List>
+            <List>Tanzánia</List>
+            <List>Thaiföld</List>
+            <List>Timor Leste</List>
+            <List>Togo</List>
+            <List>Tokelau</List>
+            <List>Tonga</List>
+            <List>Törökország</List>
+            <List>Trinidad és Tobago</List>
+            <List>Tunézia</List>
+            <List>Turks- és Caicos-szigetek</List>
+            <List>Tuvalu</List>
+            <List>Türkmenisztán</List>
+            <List>Uganda</List>
+            <List>Új-Kaledónia</List>
+            <List>Új-Zéland</List>
+            <List>Ukrajna</List>
+            <List>Uruguay</List>
+            <List>Üzbegisztán</List>
+            <List>Vanuatu</List>
+            <List>Vatikán állam</List>
+            <List>Venezuela</List>
+            <List>Vietnám</List>
+            <List>Virgin-szigetek (Brit)</List>
+            <List>Virgin-szigetek (USA)</List>
+            <List>Wallis- és Futuna-szigetek</List>
+            <List>Zambia</List>
+            <List>Zimbabwe</List>
+            <List>Zöld-foki-szigetek</List>
+            <Value>Afganisztán</Value>
+            <Value>Albánia</Value>
+            <Value>Algéria</Value>
+            <Value>Amerikai Egyesült Államok</Value>
+            <Value>Amerikai Samoa</Value>
+            <Value>Andorra</Value>
+            <Value>Angola</Value>
+            <Value>Anguilla</Value>
+            <Value>Antarktisz</Value>
+            <Value>Antigua és Barbuda</Value>
+            <Value>Argentína</Value>
+            <Value>Aruba</Value>
+            <Value>Ausztrália</Value>
+            <Value>Ausztria</Value>
+            <Value>Azerbajdzsán</Value>
+            <Value>Bahamák</Value>
+            <Value>Bahrein</Value>
+            <Value>Banglades</Value>
+            <Value>Barbados</Value>
+            <Value>Belgium</Value>
+            <Value>Belize</Value>
+            <Value>Belarusz</Value>
+            <Value>Benin</Value>
+            <Value>Bermuda</Value>
+            <Value>Bhután</Value>
+            <Value>Bolívia</Value>
+            <Value>Bosznia-Hercegovina</Value>
+            <Value>Botswana</Value>
+            <Value>Bouvet-sziget</Value>
+            <Value>Brazília</Value>
+            <Value>Brit Indiai-óceáni Terület</Value>
+            <Value>Brunei</Value>
+            <Value>Bulgária</Value>
+            <Value>Burkina Faso</Value>
+            <Value>Burundi</Value>
+            <Value>Chile</Value>
+            <Value>Ciprus</Value>
+            <Value>Cocos-szigetek</Value>
+            <Value>Comoros</Value>
+            <Value>Cook-szigetek</Value>
+            <Value>Costa Rica</Value>
+            <Value>Csád</Value>
+            <Value>Cseh Köztársaság</Value>
+            <Value>Dánia</Value>
+            <Value>Dél-afrikai Köztársaság</Value>
+            <Value>Dél-Georgia és Dél-Sandwich-szigetek</Value>
+            <Value>Dominika</Value>
+            <Value>Dominikai Köztársaság</Value>
+            <Value>Dzsibuti</Value>
+            <Value>Ecuador</Value>
+            <Value>Egyenlítői Guinea</Value>
+            <Value>Egyesült államok külső szigetei</Value>
+            <Value>Egyesült Arab Emírségek</Value>
+            <Value>Egyesült Királyság</Value>
+            <Value>Egyiptom</Value>
+            <Value>Elefántcsontpart</Value>
+            <Value>Eritrea</Value>
+            <Value>Északi-Mariana-szigetek</Value>
+            <Value>Észtország</Value>
+            <Value>Etiópia</Value>
+            <Value>Falkland-szigetek</Value>
+            <Value>Faroe-szigetek</Value>
+            <Value>Fidzsi-szigetek</Value>
+            <Value>Finnország</Value>
+            <Value>Francia déli területek</Value>
+            <Value>Francia Guyana</Value>
+            <Value>Francia Polinézia</Value>
+            <Value>Franciaország</Value>
+            <Value>Fülöp-szigetek</Value>
+            <Value>Gabon</Value>
+            <Value>Gambia</Value>
+            <Value>Ghána</Value>
+            <Value>Gibraltár</Value>
+            <Value>Görögország</Value>
+            <Value>Grenada</Value>
+            <Value>Grönland</Value>
+            <Value>Grúzia</Value>
+            <Value>Guadeloupe</Value>
+            <Value>Guam-szigetek</Value>
+            <Value>Guatemala</Value>
+            <Value>Guinea</Value>
+            <Value>Guinea-Bissau</Value>
+            <Value>Guyana</Value>
+            <Value>Haiti</Value>
+            <Value>Heard- és McDonald-szigetek</Value>
+            <Value>Holland Antillák</Value>
+            <Value>Hollandia</Value>
+            <Value>Honduras</Value>
+            <Value>Hongkong</Value>
+            <Value>Horvátország</Value>
+            <Value>India</Value>
+            <Value>Indonézia</Value>
+            <Value>Irak</Value>
+            <Value>Irán</Value>
+            <Value>Írország</Value>
+            <Value>Ismeretlen</Value>
+            <Value>Izland</Value>
+            <Value>Izrael</Value>
+            <Value>Jamaica</Value>
+            <Value>Japán</Value>
+            <Value>Jemen</Value>
+            <Value>Jersey</Value>
+            <Value>Jordánia</Value>
+            <Value>Kajmán-szigetek</Value>
+            <Value>Kambodzsa</Value>
+            <Value>Kamerun</Value>
+            <Value>Kanada</Value>
+            <Value>Karácsony-szigetek</Value>
+            <Value>Katar</Value>
+            <Value>Kazahsztán</Value>
+            <Value>Kenya</Value>
+            <Value>Kína</Value>
+            <Value>Kirgizisztán</Value>
+            <Value>Kiribati</Value>
+            <Value>Kolumbia</Value>
+            <Value>Kongó</Value>
+            <Value>Kongói Demokratikus Köztársaság</Value>
+            <Value>Koreai Köztársaság</Value>
+            <Value>Koreai NDK</Value>
+            <Value>Közép-Afrikai Köztársaság</Value>
+            <Value>Kuba</Value>
+            <Value>Kuwait</Value>
+            <Value>Laosz</Value>
+            <Value>Lengyelország</Value>
+            <Value>Lesotho</Value>
+            <Value>Lettország</Value>
+            <Value>Libanon</Value>
+            <Value>Libéria</Value>
+            <Value>Líbia</Value>
+            <Value>Liechtenstein</Value>
+            <Value>Litvánia</Value>
+            <Value>Luxemburg</Value>
+            <Value>Macedónia</Value>
+            <Value>Madagaszkár</Value>
+            <Value>Makaó</Value>
+            <Value>Malajzia</Value>
+            <Value>Malawi</Value>
+            <Value>Maldív-szigetek</Value>
+            <Value>Mali</Value>
+            <Value>Málta</Value>
+            <Value>Marokkó</Value>
+            <Value>Marshall-szigetek</Value>
+            <Value>Martinique</Value>
+            <Value>Mauritánia</Value>
+            <Value>Mauritius</Value>
+            <Value>Mayotte</Value>
+            <Value>Mexikó</Value>
+            <Value>Mikronézia</Value>
+            <Value>Moldova</Value>
+            <Value>Monaco</Value>
+            <Value>Mongólia</Value>
+            <Value>Montserrat</Value>
+            <Value>Mozambik</Value>
+            <Value>Myanmar (Burma)</Value>
+            <Value>Namíbia</Value>
+            <Value>Nauru</Value>
+            <Value>Németország</Value>
+            <Value>Nepál</Value>
+            <Value>Nicaragua</Value>
+            <Value>Niger</Value>
+            <Value>Nigéria</Value>
+            <Value>Niue</Value>
+            <Value>Norfolk szigetek</Value>
+            <Value>Norvégia</Value>
+            <Value>Nyugat-Szahara</Value>
+            <Value>Nyugat-Szamoa</Value>
+            <Value>Olaszország</Value>
+            <Value>Omán</Value>
+            <Value>Oroszország</Value>
+            <Value>Örményország</Value>
+            <Value>Pakisztán</Value>
+            <Value>Palau</Value>
+            <Value>Palesztína</Value>
+            <Value>Panama</Value>
+            <Value>Papua Új-Guinea</Value>
+            <Value>Paraguay</Value>
+            <Value>Peru</Value>
+            <Value>Pitcairn-szigetek</Value>
+            <Value>Portugália</Value>
+            <Value>Puerto Rico</Value>
+            <Value>Reunion</Value>
+            <Value>Románia</Value>
+            <Value>Ruanda</Value>
+            <Value>Salamon-szigetek</Value>
+            <Value>Salvador</Value>
+            <Value>San Marino</Value>
+            <Value>Sao Tome és Principe</Value>
+            <Value>Seychelle-szigetek</Value>
+            <Value>Sierra Leone</Value>
+            <Value>Spanyolország</Value>
+            <Value>Srí Lanka</Value>
+            <Value>Suriname</Value>
+            <Value>Svájc</Value>
+            <Value>Svalbard- és Jan Mayen-szigetek</Value>
+            <Value>Svédország</Value>
+            <Value>Szaúd-Arábia</Value>
+            <Value>Szenegál</Value>
+            <Value>Szent Ilona</Value>
+            <Value>Szent Kitts és Nevis</Value>
+            <Value>Szent Lucia</Value>
+            <Value>Szent Pierre és Miquelon</Value>
+            <Value>Szent Vincent és Grenadine-szigetek</Value>
+            <Value>Szerbia-Montenegró</Value>
+            <Value>Szingapúr</Value>
+            <Value>Szíria</Value>
+            <Value>Szlovákia</Value>
+            <Value>Szlovénia</Value>
+            <Value>Szomália</Value>
+            <Value>Szudán</Value>
+            <Value>Szváziföld</Value>
+            <Value>Tadzsikisztán</Value>
+            <Value>Tajvan</Value>
+            <Value>Tanzánia</Value>
+            <Value>Thaiföld</Value>
+            <Value>Timor Leste</Value>
+            <Value>Togo</Value>
+            <Value>Tokelau</Value>
+            <Value>Tonga</Value>
+            <Value>Törökország</Value>
+            <Value>Trinidad és Tobago</Value>
+            <Value>Tunézia</Value>
+            <Value>Turks- és Caicos-szigetek</Value>
+            <Value>Tuvalu</Value>
+            <Value>Türkmenisztán</Value>
+            <Value>Uganda</Value>
+            <Value>Új-Kaledónia</Value>
+            <Value>Új-Zéland</Value>
+            <Value>Ukrajna</Value>
+            <Value>Uruguay</Value>
+            <Value>Üzbegisztán</Value>
+            <Value>Vanuatu</Value>
+            <Value>Vatikán állam</Value>
+            <Value>Venezuela</Value>
+            <Value>Vietnám</Value>
+            <Value>Virgin-szigetek (Brit)</Value>
+            <Value>Virgin-szigetek (USA)</Value>
+            <Value>Wallis- és Futuna-szigetek</Value>
+            <Value>Zambia</Value>
+            <Value>Zimbabwe</Value>
+            <Value>Zöld-foki-szigetek</Value>
+        </ValuesList>
+        <ValuesList id="710552866" index="2">
+            <List>U=Új/New</List>
+            <List>V=Változás/Change</List>
+            <List>T=Törlés/Deletion</List>
+            <Value>U</Value>
+            <Value>V</Value>
+            <Value>T</Value>
+        </ValuesList>
+        <ValuesList id="-1367308106" index="3">
+            <List>1=férfi/male</List>
+            <List>2=nő/female</List>
+            <Value>1</Value>
+            <Value>2</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
